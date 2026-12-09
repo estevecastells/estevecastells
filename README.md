@@ -9,12 +9,13 @@
 ```
 
 <a href="https://github.com/estevecastells">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=800&color=00FF9C&center=true&vCenter=true&width=620&height=45&lines=Making+stuff+on+the+Internet;SEO+%C3%97+AI+search+%C3%97+Internet+intelligence;building+llm-pulse+%C2%B7+domscan+%C2%B7+invokely" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=800&color=00FF9C&center=true&vCenter=true&width=620&height=45&lines=Making+stuff+on+the+Internet;Open+computational+science+on+real+public+data;SEO+%C3%97+AI+search+%C3%97+Internet+intelligence;building+llm-pulse+%C2%B7+domscan+%C2%B7+invokely" alt="typing" />
 </a>
 
 <br/>
 
 [![Website](https://img.shields.io/badge/estevecastells.com-0D1117?style=flat-square&logo=hackthebox&logoColor=00FF9C)](https://estevecastells.com)
+[![Science](https://img.shields.io/badge/science-open_notebook-0D1117?style=flat-square&logo=jupyter&logoColor=00FF9C)](https://github.com/estevecastells/science)
 [![X](https://img.shields.io/badge/@estevecastells-0D1117?style=flat-square&logo=x&logoColor=white)](https://x.com/estevecastells)
 [![LinkedIn](https://img.shields.io/badge/in/estevecastells-0D1117?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/estevecastells/)
 [![Location](https://img.shields.io/badge/Barcelona-0D1117?style=flat-square&logo=googlemaps&logoColor=EA4335)](https://maps.google.com/?q=Barcelona)
@@ -29,6 +30,7 @@ esteve@internet:~$ whoami
 
 esteve@internet:~$ cat focus.txt
 > turning search, AI visibility and domains into developer tools
+> doing open, reproducible computational science on real public data
 > if it's on the Internet, I'll probably try to measure it
 
 esteve@internet:~$ uptime
@@ -55,6 +57,23 @@ drwxr-xr-x  invokely/    🟢 live   Official statistics for people & AI agents
 
 <br/>
 
+## `$ ls ~/science --open-notebook`
+
+> **Open computational science** · a human + AI research notebook built only on real public datasets. Each investigation is self-contained: code, `pytest` replication checks, a live browser tool, and a clear line between what's shown and what's still a hypothesis.
+
+```console
+esteve@internet:~$ ls ~/science
+> 9 investigations · genomics · immunology · structural biology · foundation-model audits
+```
+
+[![Repo](https://img.shields.io/badge/estevecastells%2Fscience-00FF9C?style=for-the-badge&logo=github&logoColor=0D1117)](https://github.com/estevecastells/science)
+[![Roadmap](https://img.shields.io/badge/research_roadmap-0D1117?style=for-the-badge&logo=readthedocs&logoColor=00FF9C)](https://github.com/estevecastells/science/blob/main/BACKLOG.md)
+[![DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.24974249-0D1117?style=for-the-badge&logo=zenodo&logoColor=00FF9C)](https://doi.org/10.5281/zenodo.24974249)
+
+<sub>Research software, not medical advice. MIT licensed: fork it, audit it, prove me wrong.</sub>
+
+<br/>
+
 ## `$ ls -la ~/projects --open-source`
 
 > **Open source** · clone it, break it, PR it
@@ -71,8 +90,8 @@ drwxr-xr-x  invokely/    🟢 live   Official statistics for people & AI agents
 | **[macdimscreen](https://github.com/estevecastells/macdimscreen)** | Open-source **f.lux alternative** for Mac that also works on M5 Macs, where f.lux no longer does. Warms and dims the screen after sunset and imports your f.lux settings. Rust daemon + menu bar app. | ![Rust](https://img.shields.io/badge/Rust-0D1117?style=flat-square&logo=rust&logoColor=CE422B) ![Swift](https://img.shields.io/badge/Swift-0D1117?style=flat-square&logo=swift&logoColor=F05138) |
 | **[macdetour](https://github.com/estevecastells/macdetour)** | Menu bar switch for Mac against **LaLiga's IP blocks** in Spain: sends only the addresses blocked on your network through an SSH tunnel to your own server, everything else stays on your normal connection. Rust daemon + menu bar app. | ![Rust](https://img.shields.io/badge/Rust-0D1117?style=flat-square&logo=rust&logoColor=CE422B) ![Swift](https://img.shields.io/badge/Swift-0D1117?style=flat-square&logo=swift&logoColor=F05138) |
 | **[webcam-bright](https://github.com/estevecastells/webcam-bright)** | Auto exposure for **your face, not the window behind you**. While Zoom, Meet or FaceTime has the camera on, it finds your face with Apple's on-device face detection and steers the webcam's exposure and gain until you're well lit, without touching the call's 30 fps. Tested on the Logitech C920. Menu bar app; pause it and the camera gets its own auto exposure back. | ![Swift](https://img.shields.io/badge/Swift-0D1117?style=flat-square&logo=swift&logoColor=F05138) ![SwiftUI](https://img.shields.io/badge/SwiftUI-0D1117?style=flat-square&logo=swift&logoColor=0D96F6) ![C](https://img.shields.io/badge/C-0D1117?style=flat-square&logo=c&logoColor=A8B9CC) |
-| **[awesome-ai-search](https://github.com/estevecastells/awesome-ai-search)** | My curated list of tools, platforms & resources for **AI search, GEO & AEO**. | ![List](https://img.shields.io/badge/Awesome_List-0D1117?style=flat-square&logo=awesomelists&logoColor=FC60A8) |
-| **[awesome-domain-intelligence](https://github.com/estevecastells/awesome-domain-intelligence)** | My curated list of **domain intelligence** tooling: DNS, WHOIS/RDAP, SSL, subdomains, valuation & brand protection. | ![List](https://img.shields.io/badge/Awesome_List-0D1117?style=flat-square&logo=awesomelists&logoColor=FC60A8) |
+
+<sub>Also curating: [awesome-ai-search](https://github.com/estevecastells/awesome-ai-search) · [awesome-domain-intelligence](https://github.com/estevecastells/awesome-domain-intelligence)</sub>
 
 <br/>
 
