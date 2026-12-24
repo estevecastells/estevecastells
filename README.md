@@ -113,15 +113,19 @@ esteve@internet:~$ ls ~/science
 > **Fixing bugs in the apps, tools & projects I actually use** · scratch the itch, send the patch upstream 🔧
 
 ```console
-* commit  Telegram-iOS     fix media silently not saving to Photos + AirPlay audio routing
-* commit  openai/codex     squashing bugs in the terminal coding agent I live in
-* commit  micelio-crawler  PageRank + Cloudflare log fixes for the Go SEO crawler I run
-* commit  langflow        align the MCP Streamable HTTP client with the official MCP SDK
-* commit  CodexBar         lazy-load Codex token histories so the cost panel stays light
-* commit  Softcatalà       SEO, structured data + sitemap fixes for the Catalan non-profit
+* commit  rails/rails       PostgreSQL, Action Cable & Time#change fixes/speedups (6 merged)
+* commit  rails/solid_cable keep listener critical section held across reconnects
+* commit  mcp/ruby-sdk      MCP Apps (SEP-1865), auth binding, cache & perf fixes (4 merged)
+* commit  view_component    trim per-call overhead of nested renders and slot setters
+* commit  Telegram-iOS      fix media silently not saving to Photos + AirPlay audio routing
+* commit  openai/codex      squashing bugs in the terminal coding agent I live in
+* commit  micelio-crawler   PageRank + Cloudflare log fixes for the Go SEO crawler I run
+* commit  langflow          align the MCP Streamable HTTP client with the official MCP SDK
+* commit  CodexBar          lazy-load Codex token histories so the cost panel stays light
+* commit  Softcatalà        SEO, structured data + sitemap fixes for the Catalan non-profit
 ```
 
-[`→ Telegram-iOS #2186`](https://github.com/TelegramMessenger/Telegram-iOS/pull/2186) · [`→ #2109`](https://github.com/TelegramMessenger/Telegram-iOS/pull/2109) · [`→ openai/codex`](https://github.com/openai/codex) · [`→ micelio-crawler`](https://github.com/jlhernando/micelio-crawler/pulls?q=author%3Aestevecastells) · [`→ langflow #15716`](https://github.com/langflow-ai/langflow/pull/15716) · [`→ steipete/CodexBar #3297`](https://github.com/steipete/CodexBar/pull/3297) · [`→ Softcatalà`](https://github.com/search?q=org%3ASoftcatala+author%3Aestevecastells+type%3Apr)
+[`→ rails/rails (6 merged)`](https://github.com/rails/rails/pulls?q=is%3Apr+author%3Aestevecastells+is%3Amerged) · [`→ solid_cable #107`](https://github.com/rails/solid_cable/pull/107) · [`→ mcp/ruby-sdk (4 merged)`](https://github.com/modelcontextprotocol/ruby-sdk/pulls?q=is%3Apr+author%3Aestevecastells+is%3Amerged) · [`→ view_component #2818`](https://github.com/ViewComponent/view_component/pull/2818) · [`→ Telegram-iOS #2186`](https://github.com/TelegramMessenger/Telegram-iOS/pull/2186) · [`→ #2109`](https://github.com/TelegramMessenger/Telegram-iOS/pull/2109) · [`→ openai/codex`](https://github.com/openai/codex) · [`→ micelio-crawler`](https://github.com/jlhernando/micelio-crawler/pulls?q=author%3Aestevecastells) · [`→ langflow #15716`](https://github.com/langflow-ai/langflow/pull/15716) · [`→ steipete/CodexBar #3297`](https://github.com/steipete/CodexBar/pull/3297) · [`→ Softcatalà`](https://github.com/search?q=org%3ASoftcatala+author%3Aestevecastells+type%3Apr)
 
 ---
 
